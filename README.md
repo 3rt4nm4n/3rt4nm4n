@@ -1,11 +1,11 @@
 <a href="https://onderertan.com">
-  <img src="assets/header.svg" width="100%" alt="Önder Ertan, Full Stack Software Engineer and Independent Developer, Ankara, Türkiye. A pixel-art window showing a night sky over the Ankara skyline.">
+  <img src="assets/header.svg" width="100%" alt="Önder Ertan, Full Stack Software Engineer and Independent Developer, Ankara, Türkiye. A pixel-art night sky over the Ankara skyline.">
 </a>
 
 <p align="center">
-  <a href="https://onderertan.com"><img src="https://img.shields.io/badge/onderertan.com-f5c35b?style=for-the-badge" alt="Website: onderertan.com"></a>
-  <a href="https://www.linkedin.com/in/%C3%B6nder-ertan-388a081b0/"><img src="https://img.shields.io/badge/LinkedIn-f5c35b?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://medium.com/@nigbuk1998"><img src="https://img.shields.io/badge/Medium-f5c35b?style=for-the-badge&logo=medium&logoColor=1d2c55" alt="Medium"></a>
+  <a href="https://onderertan.com">onderertan.com</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/%C3%B6nder-ertan-388a081b0/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@nigbuk1998">Medium</a>
 </p>
 
 ## About
@@ -22,86 +22,131 @@ I'm currently a full stack engineer at Albinasoft and take on freelance work for
 
 ## Featured projects
 
-<a href="https://virtualchristmastree.online/">
-  <img src="assets/projects/virtual-christmas-tree.png" width="100%" alt="Landing page of Virtual Christmas Tree: a decorated pixel-art Christmas tree under a snowy night sky, with a countdown to Christmas">
-</a>
-
 ### [Virtual Christmas Tree](https://virtualchristmastree.online/)
 
-[![Status](https://img.shields.io/website?url=https%3A%2F%2Fvirtualchristmastree.online&style=flat-square&label=status&up_message=live&up_color=3fb950&down_message=offline&down_color=lightgrey)](https://virtualchristmastree.online/)
+<p align="center">
+  <a href="https://virtualchristmastree.online/"><img src="assets/projects/virtual-christmas-tree.png" width="78%" alt="Landing page of Virtual Christmas Tree: a decorated pixel-art Christmas tree under a snowy night sky, with a countdown to Christmas"></a>
+</p>
+
+**Live at [virtualchristmastree.online](https://virtualchristmastree.online/)**
 
 A free, collaborative pixel-art Christmas tree. You plant a tree, share its link with friends, family, colleagues or a community, and they hang their Christmas wishes on it as ornaments. The messages stay sealed until 25 December.
 
 I originally built this project for my online communities, combining my interests in web development, pixel art and community-driven experiences. It has since grown into a publicly available platform used by people around the world.
 
-![Vite][vite] ![Firebase Authentication][firebase-auth] ![Railway][railway] <sub>&nbsp;HTML Canvas · REST API · Pixel art</sub>
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Vite-%23646CFF.svg?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite">
+  <img align="absmiddle" src="https://img.shields.io/badge/Firebase-%23DD2C00.svg?style=flat-square&amp;logo=firebase&amp;logoColor=white" alt="Firebase">
+  <img align="absmiddle" src="https://img.shields.io/badge/Railway-%230B0D0E.svg?style=flat-square&amp;logo=railway&amp;logoColor=white" alt="Railway">
+  <code>HTML&nbsp;Canvas</code> <code>REST&nbsp;API</code> <code>Pixel&nbsp;art</code>
+</p>
 
 ## Tech stack
 
-|                        |                                                                                                                                                                             |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Languages**          | ![Python][python] ![JavaScript][javascript] ![TypeScript][typescript] ![C#][csharp] ![SQL][sql] ![HTML5][html5] ![CSS][css]                                                 |
-| **Backend**            | ![Django][django] ![Flask][flask] ![FastAPI][fastapi] ![Node.js][nodejs]<br><sub>Django REST Framework · REST APIs · SOAP</sub>                                             |
-| **Frontend**           | ![React][react] ![Next.js][nextjs] ![Vue.js][vuejs] ![Tailwind CSS][tailwind] ![Bootstrap][bootstrap] ![jQuery][jquery]                                                     |
-| **Databases & search** | ![PostgreSQL][postgresql] ![MySQL][mysql] ![MongoDB][mongodb] ![Neo4j][neo4j] ![Redis][redis] ![Elasticsearch][elasticsearch]<br><sub>SQL Server · Oracle</sub>             |
-| **Automation & data**  | ![Scrapy][scrapy] ![Selenium][selenium] ![OpenCV][opencv] ![Pandas][pandas] ![NumPy][numpy]<br><sub>Playwright · Beautiful Soup · EasyOCR</sub>                             |
-| **AI & ML**            | ![TensorFlow][tensorflow] ![Keras][keras] ![spaCy][spacy] ![Hugging Face][huggingface] ![Ollama][ollama]<br><sub>NLP · NLTK · LLM integration · OpenAI API · GraphRAG</sub> |
-| **Cloud & DevOps**     | ![AWS][aws] ![Docker][docker] ![Railway][railway] ![Firebase][firebase] ![Git][git] ![GitHub Actions][githubactions] ![Linux][linux]<br><sub>AWS Lambda · CI/CD</sub>       |
-| **Games & creative**   | ![Three.js][threejs] ![WebGL][webgl] ![OpenGL][opengl] ![Tauri][tauri] ![Pygame][pygame] ![Aseprite][aseprite]                                                              |
+#### Languages
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Python-%233670A0.svg?style=flat-square&amp;logo=python&amp;logoColor=ffdd54" alt="Python">
+  <img align="absmiddle" src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&amp;logo=javascript&amp;logoColor=%23F7DF1E" alt="JavaScript">
+  <img align="absmiddle" src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
+  <code>C#</code>
+  <code>SQL</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+  <img align="absmiddle" src="https://img.shields.io/badge/CSS-%23663399.svg?style=flat-square&amp;logo=css&amp;logoColor=white" alt="CSS">
+</p>
+
+#### Backend
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Django-%23092E20.svg?style=flat-square&amp;logo=django&amp;logoColor=white" alt="Django">
+  <code>Django&nbsp;REST&nbsp;Framework</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Flask-%23000.svg?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask">
+  <img align="absmiddle" src="https://img.shields.io/badge/FastAPI-%23009688.svg?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img align="absmiddle" src="https://img.shields.io/badge/Node.js-%236DA55F.svg?style=flat-square&amp;logo=node.js&amp;logoColor=white" alt="Node.js">
+  <code>REST&nbsp;APIs</code>
+  <code>SOAP</code>
+</p>
+
+#### Frontend
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&amp;logo=react&amp;logoColor=%2361DAFB" alt="React">
+  <img align="absmiddle" src="https://img.shields.io/badge/Next.js-%23000.svg?style=flat-square&amp;logo=next.js&amp;logoColor=white" alt="Next.js">
+  <img align="absmiddle" src="https://img.shields.io/badge/Vue.js-%2335495e.svg?style=flat-square&amp;logo=vuedotjs&amp;logoColor=%234FC08D" alt="Vue.js">
+  <img align="absmiddle" src="https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat-square&amp;logo=tailwind-css&amp;logoColor=white" alt="Tailwind CSS">
+  <img align="absmiddle" src="https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=flat-square&amp;logo=bootstrap&amp;logoColor=white" alt="Bootstrap">
+  <img align="absmiddle" src="https://img.shields.io/badge/jQuery-%230769AD.svg?style=flat-square&amp;logo=jquery&amp;logoColor=white" alt="jQuery">
+</p>
+
+#### Databases & Search
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+  <img align="absmiddle" src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+  <code>SQL&nbsp;Server</code>
+  <code>Oracle</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB">
+  <img align="absmiddle" src="https://img.shields.io/badge/Neo4j-%23008CC1.svg?style=flat-square&amp;logo=neo4j&amp;logoColor=white" alt="Neo4j">
+  <img align="absmiddle" src="https://img.shields.io/badge/Redis-%23DD0031.svg?style=flat-square&amp;logo=redis&amp;logoColor=white" alt="Redis">
+  <img align="absmiddle" src="https://img.shields.io/badge/Elasticsearch-%230377CC.svg?style=flat-square&amp;logo=elasticsearch&amp;logoColor=white" alt="Elasticsearch">
+</p>
+
+#### Automation & Data Engineering
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Scrapy-%2360a839.svg?style=flat-square&amp;logo=scrapy&amp;logoColor=d1d2d3" alt="Scrapy">
+  <code>Playwright</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Selenium-%2343B02A.svg?style=flat-square&amp;logo=selenium&amp;logoColor=white" alt="Selenium">
+  <code>Beautiful&nbsp;Soup</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/OpenCV-%23fff.svg?style=flat-square&amp;logo=opencv&amp;logoColor=black" alt="OpenCV">
+  <code>EasyOCR</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Pandas-%23150458.svg?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas">
+  <img align="absmiddle" src="https://img.shields.io/badge/NumPy-%23013243.svg?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
+</p>
+
+#### AI & Machine Learning
+
+<p>
+  <code>NLP</code>
+  <code>NLTK</code>
+  <code>spaCy</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow">
+  <img align="absmiddle" src="https://img.shields.io/badge/Keras-%23D00000.svg?style=flat-square&amp;logo=keras&amp;logoColor=white" alt="Keras">
+  <img align="absmiddle" src="https://img.shields.io/badge/Hugging_Face-%23FFD21E.svg?style=flat-square&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face">
+  <code>OpenAI&nbsp;API</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Ollama-%23000000.svg?style=flat-square&amp;logo=ollama&amp;logoColor=white" alt="Ollama">
+  <code>LLM&nbsp;integration</code>
+  <code>GraphRAG</code>
+</p>
+
+#### Cloud & DevOps
+
+<p>
+  <code>AWS</code>
+  <code>AWS&nbsp;Lambda</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
+  <img align="absmiddle" src="https://img.shields.io/badge/Railway-%230B0D0E.svg?style=flat-square&amp;logo=railway&amp;logoColor=white" alt="Railway">
+  <img align="absmiddle" src="https://img.shields.io/badge/Firebase-%23DD2C00.svg?style=flat-square&amp;logo=firebase&amp;logoColor=white" alt="Firebase">
+  <img align="absmiddle" src="https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
+  <img align="absmiddle" src="https://img.shields.io/badge/GitHub-%23121011.svg?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub">
+  <img align="absmiddle" src="https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+  <code>CI/CD</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux">
+</p>
+
+#### Game Development & Creative Tools
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Three.js-%23000000.svg?style=flat-square&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js">
+  <img align="absmiddle" src="https://img.shields.io/badge/WebGL-%23990000.svg?style=flat-square&amp;logo=webgl&amp;logoColor=white" alt="WebGL">
+  <img align="absmiddle" src="https://img.shields.io/badge/OpenGL-%235586A4.svg?style=flat-square&amp;logo=opengl&amp;logoColor=white" alt="OpenGL">
+  <img align="absmiddle" src="https://img.shields.io/badge/Tauri-%2324C8DB.svg?style=flat-square&amp;logo=tauri&amp;logoColor=%23FFFFFF" alt="Tauri">
+  <code>Pygame</code>
+  <img align="absmiddle" src="https://img.shields.io/badge/Aseprite-%23FFFFFF.svg?style=flat-square&amp;logo=Aseprite&amp;logoColor=%237D929E" alt="Aseprite">
+</p>
 
 <br>
 
 <p align="center">
   <sub>More at <a href="https://onderertan.com">onderertan.com</a>, a portfolio built as a tiny pixel-art operating system.</sub>
 </p>
-
-<!-- Badge definitions: one style for every badge (navy background, amber logo). -->
-
-[python]: https://img.shields.io/badge/Python-1d2c55?style=flat-square&logo=python&logoColor=f5c35b
-[javascript]: https://img.shields.io/badge/JavaScript-1d2c55?style=flat-square&logo=javascript&logoColor=f5c35b
-[typescript]: https://img.shields.io/badge/TypeScript-1d2c55?style=flat-square&logo=typescript&logoColor=f5c35b
-[csharp]: https://img.shields.io/badge/C%23-1d2c55?style=flat-square&logo=dotnet&logoColor=f5c35b
-[sql]: https://img.shields.io/badge/SQL-1d2c55?style=flat-square
-[html5]: https://img.shields.io/badge/HTML5-1d2c55?style=flat-square&logo=html5&logoColor=f5c35b
-[css]: https://img.shields.io/badge/CSS3-1d2c55?style=flat-square&logo=css&logoColor=f5c35b
-[django]: https://img.shields.io/badge/Django-1d2c55?style=flat-square&logo=django&logoColor=f5c35b
-[flask]: https://img.shields.io/badge/Flask-1d2c55?style=flat-square&logo=flask&logoColor=f5c35b
-[fastapi]: https://img.shields.io/badge/FastAPI-1d2c55?style=flat-square&logo=fastapi&logoColor=f5c35b
-[nodejs]: https://img.shields.io/badge/Node.js-1d2c55?style=flat-square&logo=nodedotjs&logoColor=f5c35b
-[react]: https://img.shields.io/badge/React-1d2c55?style=flat-square&logo=react&logoColor=f5c35b
-[nextjs]: https://img.shields.io/badge/Next.js-1d2c55?style=flat-square&logo=nextdotjs&logoColor=f5c35b
-[vuejs]: https://img.shields.io/badge/Vue.js-1d2c55?style=flat-square&logo=vuedotjs&logoColor=f5c35b
-[tailwind]: https://img.shields.io/badge/Tailwind%20CSS-1d2c55?style=flat-square&logo=tailwindcss&logoColor=f5c35b
-[bootstrap]: https://img.shields.io/badge/Bootstrap-1d2c55?style=flat-square&logo=bootstrap&logoColor=f5c35b
-[jquery]: https://img.shields.io/badge/jQuery-1d2c55?style=flat-square&logo=jquery&logoColor=f5c35b
-[postgresql]: https://img.shields.io/badge/PostgreSQL-1d2c55?style=flat-square&logo=postgresql&logoColor=f5c35b
-[mysql]: https://img.shields.io/badge/MySQL-1d2c55?style=flat-square&logo=mysql&logoColor=f5c35b
-[mongodb]: https://img.shields.io/badge/MongoDB-1d2c55?style=flat-square&logo=mongodb&logoColor=f5c35b
-[neo4j]: https://img.shields.io/badge/Neo4j-1d2c55?style=flat-square&logo=neo4j&logoColor=f5c35b
-[redis]: https://img.shields.io/badge/Redis-1d2c55?style=flat-square&logo=redis&logoColor=f5c35b
-[elasticsearch]: https://img.shields.io/badge/Elasticsearch-1d2c55?style=flat-square&logo=elasticsearch&logoColor=f5c35b
-[scrapy]: https://img.shields.io/badge/Scrapy-1d2c55?style=flat-square&logo=scrapy&logoColor=f5c35b
-[selenium]: https://img.shields.io/badge/Selenium-1d2c55?style=flat-square&logo=selenium&logoColor=f5c35b
-[opencv]: https://img.shields.io/badge/OpenCV-1d2c55?style=flat-square&logo=opencv&logoColor=f5c35b
-[pandas]: https://img.shields.io/badge/Pandas-1d2c55?style=flat-square&logo=pandas&logoColor=f5c35b
-[numpy]: https://img.shields.io/badge/NumPy-1d2c55?style=flat-square&logo=numpy&logoColor=f5c35b
-[tensorflow]: https://img.shields.io/badge/TensorFlow-1d2c55?style=flat-square&logo=tensorflow&logoColor=f5c35b
-[keras]: https://img.shields.io/badge/Keras-1d2c55?style=flat-square&logo=keras&logoColor=f5c35b
-[spacy]: https://img.shields.io/badge/spaCy-1d2c55?style=flat-square&logo=spacy&logoColor=f5c35b
-[huggingface]: https://img.shields.io/badge/Hugging%20Face-1d2c55?style=flat-square&logo=huggingface&logoColor=f5c35b
-[ollama]: https://img.shields.io/badge/Ollama-1d2c55?style=flat-square&logo=ollama&logoColor=f5c35b
-[aws]: https://img.shields.io/badge/AWS-1d2c55?style=flat-square
-[docker]: https://img.shields.io/badge/Docker-1d2c55?style=flat-square&logo=docker&logoColor=f5c35b
-[railway]: https://img.shields.io/badge/Railway-1d2c55?style=flat-square&logo=railway&logoColor=f5c35b
-[firebase]: https://img.shields.io/badge/Firebase-1d2c55?style=flat-square&logo=firebase&logoColor=f5c35b
-[firebase-auth]: https://img.shields.io/badge/Firebase%20Auth-1d2c55?style=flat-square&logo=firebase&logoColor=f5c35b
-[vite]: https://img.shields.io/badge/Vite-1d2c55?style=flat-square&logo=vite&logoColor=f5c35b
-[git]: https://img.shields.io/badge/Git-1d2c55?style=flat-square&logo=git&logoColor=f5c35b
-[githubactions]: https://img.shields.io/badge/GitHub%20Actions-1d2c55?style=flat-square&logo=githubactions&logoColor=f5c35b
-[linux]: https://img.shields.io/badge/Linux-1d2c55?style=flat-square&logo=linux&logoColor=f5c35b
-[threejs]: https://img.shields.io/badge/Three.js-1d2c55?style=flat-square&logo=threedotjs&logoColor=f5c35b
-[webgl]: https://img.shields.io/badge/WebGL-1d2c55?style=flat-square&logo=webgl&logoColor=f5c35b
-[opengl]: https://img.shields.io/badge/OpenGL-1d2c55?style=flat-square&logo=opengl&logoColor=f5c35b
-[tauri]: https://img.shields.io/badge/Tauri-1d2c55?style=flat-square&logo=tauri&logoColor=f5c35b
-[pygame]: https://img.shields.io/badge/Pygame-1d2c55?style=flat-square&logo=python&logoColor=f5c35b
-[aseprite]: https://img.shields.io/badge/Aseprite-1d2c55?style=flat-square&logo=aseprite&logoColor=f5c35b
