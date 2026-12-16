@@ -41,6 +41,22 @@ I originally built this project for my online communities, combining my interest
   <code>HTML&nbsp;Canvas</code> <code>REST&nbsp;API</code> <code>Pixel&nbsp;art</code>
 </p>
 
+### [Turkish APIs](https://github.com/3rt4nm4n/turkish-apis)
+
+<p align="center">
+  <a href="https://github.com/3rt4nm4n/turkish-apis"><img src="assets/projects/turkish-apis.png" width="78%" alt="The English API list in the Turkish APIs repository: a table of APIs from Türkiye with descriptions, authentication type and HTTPS support"></a>
+</p>
+
+**Open source at [github.com/3rt4nm4n/turkish-apis](https://github.com/3rt4nm4n/turkish-apis)**
+
+A community-maintained directory that helps developers discover and integrate APIs originating from Türkiye, documented in Turkish and English. It lists more than 100 APIs, from banking and payments to e-commerce, logistics and public services, along with around 60 open data sources and Python usage examples. Developers add new entries through pull requests, and the repository has more than 500 stars on GitHub.
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Markdown-%23000000.svg?style=flat-square&amp;logo=markdown&amp;logoColor=white" alt="Markdown">
+  <img align="absmiddle" src="https://img.shields.io/badge/Python-%233670A0.svg?style=flat-square&amp;logo=python&amp;logoColor=ffdd54" alt="Python">
+  <code>Open&nbsp;source</code> <code>API&nbsp;documentation</code>
+</p>
+
 ## Tech stack
 
 #### Languages
