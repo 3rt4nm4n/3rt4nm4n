@@ -1,12 +1,4 @@
-<a href="https://onderertan.com">
-  <img src="assets/header.svg" width="100%" alt="Önder Ertan, Full Stack Software Engineer and Independent Developer, Ankara, Türkiye. A pixel-art night sky over the Ankara skyline.">
-</a>
 
-<p align="center">
-  <a href="https://onderertan.com"><img align="absmiddle" src="https://img.shields.io/badge/onderertan.com-F5C35B?style=flat-square" alt="onderertan.com"></a>
-  <a href="https://www.linkedin.com/in/%C3%B6nder-ertan-388a081b0/"><img align="absmiddle" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMjAuNDQgMjAuNDVoLTMuNTV2LTUuNTZjMC0xLjMyLS4wMjctMy4wMy0xLjg1LTMuMDMtMS44NSAwLTIuMTMgMS40NC0yLjEzIDIuOTN2NS42Nkg5LjM1VjloMy40MXYxLjU2aC4wNDZjLjQ3Ny0uOSAxLjYzLTEuODUgMy4zNy0xLjg1IDMuNjAgMCA0LjI2IDIuMzcgNC4yNiA1LjQ1djYuMjh6TTUuMzMgNy40M2MtMS4xNCAwLTIuMDYtLjkyNi0yLjA2LTIuMDYgMC0xLjEzLjkyLTIuMDYgMi4wNi0yLjA2IDEuMTQgMCAyLjA2LjkyNSAyLjA2IDIuMDYgMCAxLjEzLS45MjUgMi4wNi0yLjA2IDIuMDZ6bTEuNzggMTMuMDFIMy41NVY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkyIDAgMCAuNzc0IDAgMS43MnYyMC41NEMwIDIzLjIyLjc5MiAyNCAxLjc3IDI0aDIwLjQ1QzIzLjIgMjQgMjQgMjMuMjIgMjQgMjIuMjdWMS43MkMyNCAuNzc0IDIzLjIgMCAyMi4yMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
-  <a href="https://medium.com/@nigbuk1998"><img align="absmiddle" src="https://img.shields.io/badge/Medium-%2312100E.svg?style=flat-square&amp;logo=medium&amp;logoColor=white" alt="Medium"></a>
-</p>
 
 ## About
 
@@ -22,7 +14,7 @@ I'm currently a full stack engineer at Albinasoft and take on freelance work for
 
 ## Featured projects
 
-### [Virtual Christmas Tree](https://virtualchristmastree.online/)
+### 🎄 Virtual Christmas Tree
 
 <p align="center">
   <a href="https://virtualchristmastree.online/"><img src="assets/projects/virtual-christmas-tree.png" width="78%" alt="Landing page of Virtual Christmas Tree: a decorated pixel-art Christmas tree under a snowy night sky, with a countdown to Christmas"></a>
@@ -43,7 +35,7 @@ I originally built this project for my online communities, combining my interest
   <img align="absmiddle" src="https://img.shields.io/badge/Pixel_art-FF004D?style=flat-square" alt="Pixel art">
 </p>
 
-### [Turkish APIs](https://github.com/3rt4nm4n/turkish-apis)
+### 📂 Turkish APIs
 
 <p align="center">
   <a href="https://github.com/3rt4nm4n/turkish-apis"><img src="assets/projects/turkish-apis.png" width="78%" alt="The English API list in the Turkish APIs repository: a table of APIs from Türkiye with descriptions, authentication type and HTTPS support"></a>
