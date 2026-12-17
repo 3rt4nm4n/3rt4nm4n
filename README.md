@@ -6,13 +6,30 @@ I'm a full stack software engineer in Ankara with 5 years of professional softwa
 
 I'm currently a full stack engineer at Albinasoft and take on freelance work for e-commerce and industrial clients. Outside of that I build my own products, indie games and pixel art, mainly to find out what it takes to ship something small and have real people use it.
 
-- **Backend and APIs:** Django, DRF, Flask and FastAPI services; REST and SOAP integrations
-- **Legacy modernization:** moving older enterprise and public-sector systems onto maintainable code
-- **Data and automation:** web scraping, OCR and workflow automation that replaces manual reporting
-- **AI:** NLP, LLM integration, GraphRAG and locally hosted models
-- **Independent work:** web products, indie games, pixel art and creative programming
+- ⚙️ **Backend and APIs:** Django, DRF, Flask and FastAPI services; REST and SOAP integrations
+- 🏗️ **Legacy modernization:** moving older enterprise and public-sector systems onto maintainable code
+- 🤖 **Data and automation:** web scraping, OCR and workflow automation that replaces manual reporting
+- 🧠 **AI:** NLP, LLM integration, GraphRAG and locally hosted models
+- 🧩 **Independent work:** web products, indie games, pixel art and creative programming
 
 ## Featured projects
+
+### 📂 Turkish APIs
+
+<p align="center">
+  <a href="https://github.com/3rt4nm4n/turkish-apis"><img src="assets/projects/turkish-apis.png" width="78%" alt="The English API list in the Turkish APIs repository: a table of APIs from Türkiye with descriptions, authentication type and HTTPS support"></a>
+</p>
+
+**Open source at [github.com/3rt4nm4n/turkish-apis](https://github.com/3rt4nm4n/turkish-apis)**
+
+A community-maintained directory that helps developers discover and integrate APIs originating from Türkiye, documented in Turkish and English. It lists more than 100 APIs, from banking and payments to e-commerce, logistics and public services, along with around 60 open data sources and Python usage examples. Developers add new entries through pull requests, and the repository has more than 500 stars on GitHub.
+
+<p>
+  <img align="absmiddle" src="https://img.shields.io/badge/Markdown-%23000000.svg?style=flat-square&amp;logo=markdown&amp;logoColor=white" alt="Markdown">
+  <img align="absmiddle" src="https://img.shields.io/badge/Python-%233670A0.svg?style=flat-square&amp;logo=python&amp;logoColor=ffdd54" alt="Python">
+  <img align="absmiddle" src="https://img.shields.io/badge/Open_source-3DA639?style=flat-square" alt="Open source">
+  <img align="absmiddle" src="https://img.shields.io/badge/API_documentation-6F42C1?style=flat-square" alt="API documentation">
+</p>
 
 ### 🎄 Virtual Christmas Tree
 
@@ -35,22 +52,7 @@ I originally built this project for my online communities, combining my interest
   <img align="absmiddle" src="https://img.shields.io/badge/Pixel_art-FF004D?style=flat-square" alt="Pixel art">
 </p>
 
-### 📂 Turkish APIs
 
-<p align="center">
-  <a href="https://github.com/3rt4nm4n/turkish-apis"><img src="assets/projects/turkish-apis.png" width="78%" alt="The English API list in the Turkish APIs repository: a table of APIs from Türkiye with descriptions, authentication type and HTTPS support"></a>
-</p>
-
-**Open source at [github.com/3rt4nm4n/turkish-apis](https://github.com/3rt4nm4n/turkish-apis)**
-
-A community-maintained directory that helps developers discover and integrate APIs originating from Türkiye, documented in Turkish and English. It lists more than 100 APIs, from banking and payments to e-commerce, logistics and public services, along with around 60 open data sources and Python usage examples. Developers add new entries through pull requests, and the repository has more than 500 stars on GitHub.
-
-<p>
-  <img align="absmiddle" src="https://img.shields.io/badge/Markdown-%23000000.svg?style=flat-square&amp;logo=markdown&amp;logoColor=white" alt="Markdown">
-  <img align="absmiddle" src="https://img.shields.io/badge/Python-%233670A0.svg?style=flat-square&amp;logo=python&amp;logoColor=ffdd54" alt="Python">
-  <img align="absmiddle" src="https://img.shields.io/badge/Open_source-3DA639?style=flat-square" alt="Open source">
-  <img align="absmiddle" src="https://img.shields.io/badge/API_documentation-6F42C1?style=flat-square" alt="API documentation">
-</p>
 
 ## Tech stack
 
@@ -160,4 +162,6 @@ A community-maintained directory that helps developers discover and integrate AP
 
 <p align="center">
   <sub>More at <a href="https://onderertan.com">onderertan.com</a>, a portfolio built as a tiny pixel-art operating system.</sub>
+  <br>
+  <sub>☕ If you enjoy my work, consider <a href="https://buymeacoffee.com/onderertan">buying me a coffee</a>.</sub>
 </p>
